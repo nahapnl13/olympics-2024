@@ -5,4 +5,15 @@
 @tailwind utilities;
 
 * { box-sizing: border-box; }
-body { font-family: 'Inter', sans-serif; margin: 0; }
+body { font-family: 'Inter', sans-serif; margin: 0; background-color: #F5F5F5; }
+
+/* Smooth scroll */
+html { scroll-behavior: smooth; }
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #F5F5F5; }
+::-webkit-scrollbar-thumb { background: #0057A8; border-radius: 3px; }
+
+/* Prevent layout shift from scrollbar */
+html { overflow-y: scroll; }
