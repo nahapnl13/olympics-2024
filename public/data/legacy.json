@@ -1,0 +1,102 @@
+{
+  "economicImpact": 11100,
+  "jobsCreated": 13000,
+  "fishSpecies": 23,
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "L'annonce qui a tout changé",
+      "period": "before",
+      "text": "Quand Paris a été désignée ville hôte en septembre 2017, j'habitais déjà dans le 10e. Je me souviens d'avoir regardé le Canal Saint-Martin et de m'être demandé ce que ça allait changer pour nous. La réponse allait prendre sept ans à se révéler.",
+      "quote": "Paris n'accueille pas les Jeux. Paris devient les Jeux.",
+      "quoteAuthor": "Tony Estanguet, Président Paris 2024"
+    },
+    {
+      "id": "ch2",
+      "title": "Le chantier de Saint-Denis",
+      "period": "before",
+      "text": "En 2022 et 2023, tout le nord de Paris était un gigantesque chantier. Le Village olympique poussait entre Saint-Denis et Saint-Ouen. La Seine-Saint-Denis, longtemps oubliée des grands projets, devenait le cœur battant des Jeux. Pour la première fois, les projecteurs se tournaient vers nos quartiers.",
+      "quote": "Ce n'est plus 'la banlieue'. C'est le futur de Paris.",
+      "quoteAuthor": "Mathieu L., habitant de Saint-Denis"
+    },
+    {
+      "id": "ch3",
+      "title": "L'été olympique",
+      "period": "during",
+      "text": "Le 26 juillet 2024, la cérémonie d'ouverture sur la Seine a stupéfié le monde entier. Des bateaux remontant le fleuve, Lady Gaga au Trocadéro, Céline Dion sur la Tour Eiffel... Et moi, debout sur mon balcon du 10e, entendant le son des feux d'artifice se répercuter entre les immeubles haussmanniens.",
+      "quote": "J'ai vu Paris se souvenir d'elle-même.",
+      "quoteAuthor": "Sophie M., habitante du 10e arrondissement"
+    },
+    {
+      "id": "ch4",
+      "title": "La Seine réhabilitée",
+      "period": "during",
+      "text": "Le plus grand exploit n'était peut-être pas sportif. La Seine, polluée depuis des décennies, a accueilli des épreuves de natation et de triathlon. 1,4 milliard d'euros investis pour nettoyer le fleuve. Et quand les athlètes ont plongé sans tomber malades, toute une ville a réalisé que l'impossible était devenu possible.",
+      "quote": "Si on peut nager dans la Seine pour les JO, on peut continuer à le faire après.",
+      "quoteAuthor": "Anne Hidalgo, Maire de Paris"
+    },
+    {
+      "id": "ch5",
+      "title": "L'héritage durable",
+      "period": "after",
+      "text": "Six mois après la clôture des Jeux, le Village olympique de Saint-Denis est devenu 6 000 logements sociaux et intermédiaires. Le Centre Aquatique accueille les scolaires du 93. La Seine est baignable trois mois par an. Et moi, je prends désormais le métro ligne 15 pour aller travailler en 18 minutes.",
+      "quote": "Les Jeux sont partis. Ce qu'ils ont construit est resté.",
+      "quoteAuthor": "Ibrahim K., habitant de Plaine Commune"
+    }
+  ],
+  "beforeAfter": [
+    {
+      "id": "ba1",
+      "label": "Seine — Qualité de l'eau",
+      "before": { "colorFrom": "#4B5563", "colorTo": "#1F2937", "caption": "Avant : eau polluée, baignade interdite depuis 1923" },
+      "after": { "colorFrom": "#0057A8", "colorTo": "#38BDF8", "caption": "Après : eau baignable, 23 espèces de poissons retrouvées" }
+    },
+    {
+      "id": "ba2",
+      "label": "Village Olympique — Saint-Denis",
+      "before": { "colorFrom": "#6B7280", "colorTo": "#9CA3AF", "caption": "Avant : friches industrielles et terrains vagues" },
+      "after": { "colorFrom": "#10B981", "colorTo": "#34D399", "caption": "Après : 6 000 logements, parcs, équipements publics" }
+    },
+    {
+      "id": "ba3",
+      "label": "Centre Aquatique — Saint-Denis",
+      "before": { "colorFrom": "#374151", "colorTo": "#6B7280", "caption": "Avant : terrain nu sans infrastructure sportive" },
+      "after": { "colorFrom": "#0057A8", "colorTo": "#60A5FA", "caption": "Après : 5 000 places, bassins olympiques accessibles aux scolaires" }
+    },
+    {
+      "id": "ba4",
+      "label": "Grand Palais — Rénovation",
+      "before": { "colorFrom": "#78716C", "colorTo": "#A8A29E", "caption": "Avant : fermé depuis 2021 pour travaux urgents" },
+      "after": { "colorFrom": "#F4C430", "colorTo": "#FCD34D", "caption": "Après : restauré, rouvert au public, nouveau musée" }
+    },
+    {
+      "id": "ba5",
+      "label": "Transport — Grand Paris Express",
+      "before": { "colorFrom": "#991B1B", "colorTo": "#DC2626", "caption": "Avant : banlieue mal reliée, 45 min en transports" },
+      "after": { "colorFrom": "#1D4ED8", "colorTo": "#3B82F6", "caption": "Après : 18 min jusqu'au centre de Paris en métro ligne 15" }
+    }
+  ],
+  "quarters": [
+    {
+      "id": "saint-denis",
+      "name": "Saint-Denis",
+      "lat": 48.935,
+      "lng": 2.357,
+      "changes": ["Village olympique → 6 000 logements sociaux", "Centre Aquatique olympique pérenne", "Réaménagement urbain complet du centre-ville"]
+    },
+    {
+      "id": "saint-ouen",
+      "name": "Saint-Ouen",
+      "lat": 48.912,
+      "lng": 2.333,
+      "changes": ["Arena La Défense Arena rénovée", "Nouvelles liaisons Grand Paris Express", "Réhabilitation des berges de Seine"]
+    },
+    {
+      "id": "plaine-commune",
+      "name": "Plaine Commune",
+      "lat": 48.926,
+      "lng": 2.363,
+      "changes": ["13 000 emplois créés pendant les JO", "Rénovation urbaine de 12 communes", "Programmes sociaux et éducatifs renforcés"]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "innovations": [
+    { "id": "ia-arbitrage", "name": "IA d'arbitrage", "category": "IA & Data", "description": "Système d'IA analysant les mouvements en temps réel pour assister les arbitres. Utilisé en escrime, taekwondo et gymnastique. Réduit les contestations de 40%.", "impact": 85, "keyFigure": "40% de contestations en moins", "icon": "🤖" },
+    { "id": "analyse-biomecaniques", "name": "Analyse biomécanique", "category": "IA & Data", "description": "Capteurs et IA analysant la posture, la vitesse et la puissance des athlètes pendant les épreuves. 50 capteurs par athlète en natation.", "impact": 78, "keyFigure": "50 capteurs par nageur", "icon": "📊" },
+    { "id": "prediction-performances", "name": "Prédiction des performances", "category": "IA & Data", "description": "Algorithme entraîné sur 100 ans de données olympiques pour prédire les résultats avec 73% de précision.", "impact": 70, "keyFigure": "73% de précision prédictive", "icon": "🧠" },
+    { "id": "drones-securite", "name": "Drones de surveillance", "category": "Sécurité", "description": "Flotte de 500 drones autonomes patrouillant les sites olympiques. Reconnaissance de comportements suspects sans surveillance permanente humaine.", "impact": 90, "keyFigure": "500 drones déployés", "icon": "🚁" },
+    { "id": "videosurveillance-ia", "name": "Vidéosurveillance IA", "category": "Sécurité", "description": "45 000 caméras couplées à une IA de détection comportementale. Système encadré légalement, sans reconnaissance faciale d'identité.", "impact": 88, "keyFigure": "45 000 caméras connectées", "icon": "📷" },
+    { "id": "passeport-digital", "name": "Passeport numérique athlète", "category": "Sécurité", "description": "Accréditation digitale blockchain pour les 45 000 athlètes, officiels et journalistes. Zéro papier, vérification en 2 secondes.", "impact": 75, "keyFigure": "45 000 accréditations digitales", "icon": "🔐" },
+    { "id": "bus-hydrogene", "name": "Bus à hydrogène", "category": "Transport", "description": "500 bus hydrogène et électriques déployés pour les JO, avec recharge solaire. Zéro émission sur les 300 km de couloirs olympiques.", "impact": 80, "keyFigure": "500 bus zéro émission", "icon": "🚌" },
+    { "id": "optimisation-trafic", "name": "IA d'optimisation trafic", "category": "Transport", "description": "Système ajustant les feux de circulation en temps réel pour les convois olympiques. Réduction des temps de trajet de 28%.", "impact": 72, "keyFigure": "-28% temps de trajet", "icon": "🚦" },
+    { "id": "energie-renouvelable", "name": "100% Énergies renouvelables", "category": "Écoresponsabilité", "description": "Tous les sites olympiques alimentés en énergie 100% renouvelable via des contrats EDF EnR. Première fois dans l'histoire des JO.", "impact": 95, "keyFigure": "100% ENR — première historique", "icon": "🌱" },
+    { "id": "bilan-carbone", "name": "Bilan carbone -50%", "category": "Écoresponsabilité", "description": "Empreinte carbone des JO réduite de 50% vs JO précédents. 95% d'infrastructures existantes ou temporaires réutilisées.", "impact": 87, "keyFigure": "-50% d'empreinte carbone", "icon": "♻️" },
+    { "id": "nourriture-locale", "name": "Restauration durable", "category": "Écoresponsabilité", "description": "80% de la nourriture d'origine française ou européenne, 60% biologique. 13 millions de repas servis pendant les JO.", "impact": 65, "keyFigure": "60% bio, 80% local", "icon": "🥗" },
+    { "id": "diffusion-8k", "name": "Diffusion 4K/8K & IA", "category": "Diffusion médias", "description": "OBS produit 11 000 heures de contenu en 4K HDR. Premières épreuves en 8K. IA générant automatiquement des résumés dans 60 langues.", "impact": 92, "keyFigure": "11 000h de contenu 4K", "icon": "📺" },
+    { "id": "commentaires-ia", "name": "Commentaires IA multilingues", "category": "Diffusion médias", "description": "IA générant des commentaires sportifs en temps réel dans 35 langues pour les épreuves non couvertes par des journalistes.", "impact": 68, "keyFigure": "35 langues en temps réel", "icon": "🎙️" },
+    { "id": "flux-simultanes", "name": "206 flux simultanés", "category": "Diffusion médias", "description": "Chaque nation diffuseur reçoit un flux HD personnalisé avec les épreuves de ses athlètes en priorité. Infrastructure cloud AWS.", "impact": 80, "keyFigure": "206 flux nationaux simultanés", "icon": "🌐" },
+    { "id": "realite-augmentee", "name": "Réalité augmentée spectateurs", "category": "Diffusion médias", "description": "Application officielle Paris 2024 avec AR : pointer son téléphone sur un athlète pour voir ses stats en temps réel. 10 millions de téléchargements.", "impact": 74, "keyFigure": "10M de téléchargements", "icon": "📱" }
+  ],
+  "radarData": [
+    { "category": "IA & Data", "score": 78 },
+    { "category": "Sécurité", "score": 84 },
+    { "category": "Transport", "score": 76 },
+    { "category": "Écoresponsabilité", "score": 82 },
+    { "category": "Diffusion médias", "score": 79 }
+  ]
+}

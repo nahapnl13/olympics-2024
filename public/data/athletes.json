@@ -1,0 +1,118 @@
+{
+  "totalMedals": 329,
+  "worldRecords": 6,
+  "olympicRecords": 18,
+  "medals": [
+    { "country": "États-Unis", "code": "USA", "gold": 40, "silver": 44, "bronze": 42, "total": 126 },
+    { "country": "Chine", "code": "CHN", "gold": 40, "silver": 27, "bronze": 24, "total": 91 },
+    { "country": "Grande-Bretagne", "code": "GBR", "gold": 14, "silver": 22, "bronze": 29, "total": 65 },
+    { "country": "France", "code": "FRA", "gold": 16, "silver": 26, "bronze": 22, "total": 64 },
+    { "country": "Australie", "code": "AUS", "gold": 18, "silver": 19, "bronze": 16, "total": 53 },
+    { "country": "Japon", "code": "JPN", "gold": 20, "silver": 12, "bronze": 13, "total": 45 },
+    { "country": "Italie", "code": "ITA", "gold": 12, "silver": 13, "bronze": 15, "total": 40 },
+    { "country": "Pays-Bas", "code": "NED", "gold": 15, "silver": 7, "bronze": 12, "total": 34 },
+    { "country": "Allemagne", "code": "GER", "gold": 12, "silver": 13, "bronze": 8, "total": 33 },
+    { "country": "Corée du Sud", "code": "KOR", "gold": 13, "silver": 9, "bronze": 10, "total": 32 },
+    { "country": "Canada", "code": "CAN", "gold": 9, "silver": 7, "bronze": 11, "total": 27 },
+    { "country": "Nouvelle-Zélande", "code": "NZL", "gold": 10, "silver": 7, "bronze": 3, "total": 20 },
+    { "country": "Brésil", "code": "BRA", "gold": 3, "silver": 7, "bronze": 10, "total": 20 },
+    { "country": "Kenya", "code": "KEN", "gold": 4, "silver": 2, "bronze": 5, "total": 11 },
+    { "country": "Roumanie", "code": "ROU", "gold": 3, "silver": 4, "bronze": 5, "total": 12 }
+  ],
+  "athletes": [
+    {
+      "id": "leon-marchand",
+      "name": "Léon Marchand",
+      "country": "France",
+      "code": "FRA",
+      "discipline": "Natation",
+      "bio": "Léon Marchand est le plus grand nageur français de l'histoire. À Paris 2024, il a remporté 4 médailles d'or individuelles en 4 jours, devenant la star incontestée des JO à domicile et émerveillant le monde entier.",
+      "medals": [
+        { "type": "gold", "event": "200m 4 nages" },
+        { "type": "gold", "event": "400m 4 nages" },
+        { "type": "gold", "event": "200m papillon" },
+        { "type": "gold", "event": "200m brasse" }
+      ],
+      "records": ["Record olympique 400m 4 nages : 4:02.95", "Record olympique 200m 4 nages : 1:54.06"],
+      "stats": [
+        { "label": "Vitesse", "value": 84, "max": 100 },
+        { "label": "Endurance", "value": 98, "max": 100 },
+        { "label": "Polyvalence", "value": 95, "max": 100 },
+        { "label": "Explosivité", "value": 90, "max": 100 },
+        { "label": "Régularité", "value": 97, "max": 100 }
+      ]
+    },
+    {
+      "id": "mondo-duplantis",
+      "name": "Mondo Duplantis",
+      "country": "Suède",
+      "code": "SWE",
+      "discipline": "Athlétisme — Perche",
+      "bio": "Armand 'Mondo' Duplantis a effacé son propre record du monde à Paris avec un saut à 6,25m, sa 9e amélioration du record mondial. À seulement 24 ans, il domine la discipline depuis 4 ans.",
+      "medals": [
+        { "type": "gold", "event": "Saut à la perche" }
+      ],
+      "records": ["Record du monde : 6.25m (Paris 2024)"],
+      "stats": [
+        { "label": "Puissance", "value": 97, "max": 100 },
+        { "label": "Précision", "value": 99, "max": 100 },
+        { "label": "Régularité", "value": 95, "max": 100 },
+        { "label": "Explosivité", "value": 93, "max": 100 },
+        { "label": "Expérience", "value": 85, "max": 100 }
+      ]
+    },
+    {
+      "id": "simone-biles",
+      "name": "Simone Biles",
+      "country": "États-Unis",
+      "code": "USA",
+      "discipline": "Gymnastique artistique",
+      "bio": "Après avoir déclaré forfait à Tokyo 2021, Simone Biles a réalisé un retour triomphal à Paris, remportant 3 médailles d'or et devenant la gymnaste la plus médaillée de l'histoire olympique avec 11 médailles au total.",
+      "medals": [
+        { "type": "gold", "event": "Par équipes" },
+        { "type": "gold", "event": "Concours général individuel" },
+        { "type": "gold", "event": "Sol" },
+        { "type": "silver", "event": "Poutre" }
+      ],
+      "records": ["Gymnaste la plus médaillée de l'histoire olympique (11 médailles)"],
+      "stats": [
+        { "label": "Difficulté", "value": 99, "max": 100 },
+        { "label": "Exécution", "value": 98, "max": 100 },
+        { "label": "Artistisme", "value": 96, "max": 100 },
+        { "label": "Mental", "value": 92, "max": 100 },
+        { "label": "Palmarès", "value": 100, "max": 100 }
+      ]
+    }
+  ],
+  "progressions": {
+    "leon-marchand": [
+      { "year": 2020, "score": 4.28 },
+      { "year": 2021, "score": 4.18 },
+      { "year": 2022, "score": 4.09 },
+      { "year": 2023, "score": 4.04 },
+      { "year": 2024, "score": 4.03 }
+    ],
+    "mondo-duplantis": [
+      { "year": 2020, "score": 6.07 },
+      { "year": 2021, "score": 6.19 },
+      { "year": 2022, "score": 6.21 },
+      { "year": 2023, "score": 6.22 },
+      { "year": 2024, "score": 6.25 }
+    ],
+    "simone-biles": [
+      { "year": 2016, "score": 15.8 },
+      { "year": 2019, "score": 16.1 },
+      { "year": 2021, "score": 14.9 },
+      { "year": 2023, "score": 15.6 },
+      { "year": 2024, "score": 15.9 }
+    ]
+  },
+  "records": [
+    { "event": "Saut à la perche H", "athlete": "Mondo Duplantis", "country": "SWE", "value": "6.25m", "type": "world" },
+    { "event": "400m 4 nages H", "athlete": "Léon Marchand", "country": "FRA", "value": "4:02.95", "type": "olympic" },
+    { "event": "200m 4 nages H", "athlete": "Léon Marchand", "country": "FRA", "value": "1:54.06", "type": "olympic" },
+    { "event": "100m H", "athlete": "Noah Lyles", "country": "USA", "value": "9.79s", "type": "olympic" },
+    { "event": "Marathon F", "athlete": "Sifan Hassan", "country": "NED", "value": "2:22:55", "type": "olympic" },
+    { "event": "4x100m relais H", "athlete": "États-Unis", "country": "USA", "value": "37.50s", "type": "world" }
+  ]
+}

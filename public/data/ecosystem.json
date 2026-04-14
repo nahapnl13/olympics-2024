@@ -1,0 +1,62 @@
+{
+  "actors": {
+    "id": "cio",
+    "name": "CIO",
+    "role": "Comité International Olympique",
+    "description": "Instance suprême du mouvement olympique, basée à Lausanne. Supervise l'organisation des JO et alloue les droits TV (7,3Mds$ pour 2021-2024).",
+    "children": [
+      {
+        "id": "cojo",
+        "name": "Paris 2024",
+        "role": "Comité d'Organisation",
+        "description": "Organisateur local des JO Paris 2024. Budget : 8,8Mds€. Présidé par Tony Estanguet.",
+        "children": [
+          {
+            "id": "athletes",
+            "name": "Athlètes",
+            "role": "10 714 compétiteurs",
+            "description": "10 714 athlètes de 206 nations, dans 32 sports et 329 épreuves."
+          },
+          {
+            "id": "sponsors",
+            "name": "Sponsors",
+            "role": "Partenaires TOP & nationaux",
+            "description": "Partenaires TOP : Airbnb, Alibaba, Atos, Bridgestone, Coca-Cola, Intel, Omega, Panasonic, Procter & Gamble, Samsung, Toyota, Visa."
+          },
+          {
+            "id": "medias",
+            "name": "Médias",
+            "role": "Diffuseurs mondiaux",
+            "description": "4 milliards de téléspectateurs dans 184 pays. France Télévisions et Eurosport pour la France."
+          }
+        ]
+      },
+      {
+        "id": "host",
+        "name": "Ville de Paris",
+        "role": "Ville hôte",
+        "description": "Paris accueille les JO pour la 3e fois (1900, 1924, 2024). Contribution publique : ~3Mds€."
+      }
+    ]
+  },
+  "venues": [
+    { "id": "stade-france", "name": "Stade de France", "sport": ["Athlétisme", "Rugby à 7"], "capacity": 80698, "lat": 48.9244, "lng": 2.3601, "city": "Saint-Denis", "description": "Stade national français, inauguré en 1998. Accueille les épreuves d'athlétisme et les finales de rugby à 7." },
+    { "id": "bercy", "name": "Accor Arena (Bercy)", "sport": ["Boxe", "Haltérophilie", "Gymnastique"], "capacity": 20300, "lat": 48.8382, "lng": 2.3790, "city": "Paris 12e", "description": "La plus grande salle de spectacle de Paris. Centre de la boxe olympique et de l'haltérophilie." },
+    { "id": "roland-garros", "name": "Roland-Garros", "sport": ["Tennis", "Boxe"], "capacity": 15000, "lat": 48.8475, "lng": 2.2495, "city": "Paris 16e", "description": "Temple de la terre battue. Accueille le tennis olympique sur le Central Philippe-Chatrier." },
+    { "id": "champ-de-mars", "name": "Champ-de-Mars", "sport": ["Judo", "Lutte"], "capacity": 8000, "lat": 48.8556, "lng": 2.2986, "city": "Paris 7e", "description": "Arène provisoire au pied de la Tour Eiffel. Accueille le judo et la lutte." },
+    { "id": "grand-palais", "name": "Grand Palais", "sport": ["Escrime", "Taekwondo"], "capacity": 8000, "lat": 48.8661, "lng": 2.3125, "city": "Paris 8e", "description": "Monument historique restauré pour accueillir l'escrime et le taekwondo." },
+    { "id": "invalides", "name": "Esplanade des Invalides", "sport": ["Tir à l'arc", "Para-athlétisme"], "capacity": 13000, "lat": 48.8566, "lng": 2.3122, "city": "Paris 7e", "description": "Cadre majestueux devant l'Hôtel des Invalides pour le tir à l'arc." },
+    { "id": "trocadero", "name": "Trocadéro", "sport": ["Triathlon", "Natation marathon"], "capacity": 12000, "lat": 48.8637, "lng": 2.2887, "city": "Paris 16e", "description": "Départ et arrivée du triathlon et de la natation en eaux libres dans la Seine rénovée." },
+    { "id": "aquatics-centre", "name": "Centre Aquatique", "sport": ["Natation artistique", "Water-polo", "Plongeon"], "capacity": 5000, "lat": 48.9219, "lng": 2.3623, "city": "Saint-Denis", "description": "Nouvelle infrastructure pérenne de 5000 places, emblème de l'héritage des JO." },
+    { "id": "marseille", "name": "Marina de Marseille", "sport": ["Voile"], "capacity": 18000, "lat": 43.2965, "lng": 5.3698, "city": "Marseille", "description": "La rade de Marseille accueille les épreuves de voile en Méditerranée." },
+    { "id": "lyon", "name": "Groupama Stadium", "sport": ["Football"], "capacity": 59186, "lat": 45.7654, "lng": 4.9822, "city": "Lyon", "description": "Stade moderne de Lyon accueillant les épreuves de football olympique." }
+  ],
+  "budget": [
+    { "category": "Sécurité", "amount": 2400, "color": "#0057A8" },
+    { "category": "Opérations", "amount": 2100, "color": "#EF3340" },
+    { "category": "Villages & Hébergement", "amount": 1600, "color": "#F4C430" },
+    { "category": "Cérémonie & Culture", "amount": 1200, "color": "#6B7280" },
+    { "category": "Infrastructure", "amount": 900, "color": "#10B981" },
+    { "category": "Transport", "amount": 600, "color": "#8B5CF6" }
+  ]
+}
