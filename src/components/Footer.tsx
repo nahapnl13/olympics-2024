@@ -8,10 +8,9 @@ const sections = [
 ]
 
 const members = [
-  'Arthur D.',
-  'Membre 2',
-  'Membre 3',
-  'Membre 4',
+  'Arthur Desclos',
+  'Charly Stouvenot',
+  'Tom Valat',
 ]
 
 export function Footer() {
